@@ -10,38 +10,38 @@
   const demoProducts = [
     {
       id: "demo-1",
-      name: "Gelang Bunga Pastel",
+      name: "Bentuk Huruf",
       category: "Aksesori",
-      price: 25000,
-      description: "Gelang manik warna pastel yang manis untuk menemani harimu.",
-      image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80",
+      price: 5000,
+      description: "Huruf Alfabet sesuai request dari A-Z.",
+      image:  "images/huruf.jpeg",
       available: true
     },
     {
       id: "demo-2",
-      name: "Kalung Beads Ceria",
+      name: "Bentuk Buah",
       category: "Aksesori",
-      price: 35000,
+      price: 3000,
       description: "Rangkaian manik warna-warni dengan sentuhan playful.",
-      image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80",
+      image: "images/buah.jpeg",
       available: true
     },
     {
       id: "demo-3",
-      name: "Charm Handmade",
-      category: "Souvenir",
-      price: 18000,
-      description: "Gantungan kecil yang cocok jadi hadiah untuk orang tersayang.",
-      image: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=80",
+      name: "Tempat Tisu Mini",
+      category: "Dekorasi",
+      price: 50000,
+      description: "Hiasan yang cocok supaya tempat tisu kalian lebih berwarna.",
+      image: "images/tisukecil.jpeg",
       available: true
     },
     {
       id: "demo-4",
-      name: "Aksesori Eksklusif",
+      name: "Rak Aqua",
       category: "Dekorasi",
-      price: 45000,
-      description: "Detail handmade untuk mempercantik sudut favoritmu.",
-      image: "https://images.unsplash.com/photo-1576021182211-9ea8dced3690?auto=format&fit=crop&w=700&q=80",
+      price: 100000,
+      description: "Detail handmade untuk mempercantik rak aquamu.",
+      image: "images/rakaqua.jpeg",
       available: true
     }
   ];
